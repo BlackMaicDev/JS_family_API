@@ -19,7 +19,7 @@ lerna-debug.log*
 /coverage
 /.nyc_output
 
-# IDEs and editors
+# IDEs and editorss
 /.idea
 .project
 .classpath
